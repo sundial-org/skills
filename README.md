@@ -2,7 +2,7 @@
 
 The `skill` skill can help you find, improve, and publish skills — install it with `npx sundial-hub add skill`.
 
-&#8203;
+I'm editing this thi
 
 You'll be able to peruse this library of curated skills, plus 50,000+ more aggregated from the web. Browse the `skills/` directory or install any skill with:
 
